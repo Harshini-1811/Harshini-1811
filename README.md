@@ -15,21 +15,16 @@
 <br/>
 
 <img title="Profile views" src="https://komarev.com/ghpvc/?username=Harshini-1811&label=Profile%20Views&color=24283b&style=flat-square&labelColor=1a1b27" alt="Profile views"/>
-<a href="https://github.com/Harshini-1811?tab=followers"><img title="GitHub followers" src="https://img.shields.io/github/followers/Harshini-1811?label=Followers&style=flat-square&logo=github&logoColor=7aa2f7&color=24283b&labelColor=1a1b27" alt="GitHub followers"/></a>
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7aa2f7,100:0d1117&height=70&section=header&animation=twinkling" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:7aa2f7,100:0d1117&section=header" width="100%" alt=""/>
-
-<br/>
-
 <sub><code>01 · ABOUT</code></sub>
 
-<h2>About Me</h2>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2500&pause=1800&color=C0CAF5&center=true&vCenter=true&width=500&height=50&lines=About+Me" alt="About Me"/>
 
 <table>
 <tr>
@@ -56,17 +51,13 @@
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7aa2f7,100:0d1117&height=70&section=header&animation=twinkling" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:7aa2f7,100:0d1117&section=header" width="100%" alt=""/>
-
-<br/>
-
 <sub><code>02 · SELECTED WORK</code></sub>
 
-<h2>Featured Projects</h2>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2500&pause=1800&color=C0CAF5&center=true&vCenter=true&width=500&height=50&lines=Featured+Projects" alt="Featured Projects"/>
 
 <table>
 <tr>
@@ -114,17 +105,13 @@
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7aa2f7,100:0d1117&height=70&section=header&animation=twinkling" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:7aa2f7,100:0d1117&section=header" width="100%" alt=""/>
-
-<br/>
-
 <sub><code>03 · TOOLKIT</code></sub>
 
-<h2>Tech Stack</h2>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2500&pause=1800&color=C0CAF5&center=true&vCenter=true&width=500&height=50&lines=Tech+Stack" alt="Tech Stack"/>
 
 <table>
 <tr>
@@ -141,66 +128,13 @@
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7aa2f7,100:0d1117&height=70&section=header&animation=twinkling" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:7aa2f7,100:0d1117&section=header" width="100%" alt=""/>
+<sub><code>04 · IN PROGRESS</code></sub>
 
-<br/>
-
-<sub><code>04 · ACTIVITY</code></sub>
-
-<h2>GitHub Analytics</h2>
-
-<img title="GitHub stats" height="175" src="https://github-readme-stats.vercel.app/api?username=Harshini-1811&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats"/>
-<img title="Top languages" height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshini-1811&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
-
-<br/><br/>
-
-<img title="Contribution streak" src="https://streak-stats.demolab.com?user=Harshini-1811&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img title="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshini-1811&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%"/>
-
-<br/><br/>
-
-<img title="Contribution snake" src="https://raw.githubusercontent.com/Harshini-1811/Harshini-1811/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:7aa2f7,100:0d1117&section=header" width="100%" alt=""/>
-
-<br/>
-
-<sub><code>05 · PROFILE</code></sub>
-
-<h2>Achievements</h2>
-
-<a href="https://leetcode.com/u/harshiniyaddlapalli/"><img title="LeetCode stats" src="https://leetcard.jacoblin.cool/harshiniyaddlapalli?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" width="70%"/></a>
-
-<br/><br/>
-
-<img title="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=Harshini-1811&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="GitHub trophies"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:7aa2f7,100:0d1117&section=header" width="100%" alt=""/>
-
-<br/>
-
-<sub><code>06 · IN PROGRESS</code></sub>
-
-<h2>Currently Learning</h2>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2500&pause=1800&color=C0CAF5&center=true&vCenter=true&width=500&height=50&lines=Currently+Learning" alt="Currently Learning"/>
 
 <img src="https://img.shields.io/badge/Advanced%20Python-1a1b27?style=for-the-badge&logo=python&logoColor=7aa2f7" alt="Advanced Python"/>
 <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=for-the-badge&logo=fastapi&logoColor=7aa2f7" alt="FastAPI"/>
@@ -211,17 +145,13 @@
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7aa2f7,100:0d1117&height=70&section=header&animation=twinkling" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:7aa2f7,100:0d1117&section=header" width="100%" alt=""/>
+<sub><code>05 · CONTACT</code></sub>
 
-<br/>
-
-<sub><code>07 · CONTACT</code></sub>
-
-<h2>Let's Connect</h2>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2500&pause=1800&color=C0CAF5&center=true&vCenter=true&width=500&height=50&lines=Let%27s+Connect" alt="Let's Connect"/>
 
 <sub>Open to AI Engineering, Software Engineering, Python Development and Full Stack opportunities.</sub>
 
@@ -232,11 +162,7 @@
 <a href="https://github.com/Harshini-1811"><img title="github.com/Harshini-1811" src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub"/></a>
 <a href="https://leetcode.com/u/harshiniyaddlapalli/"><img title="LeetCode profile" src="https://img.shields.io/badge/LeetCode-1a1b27?style=for-the-badge&logo=leetcode&logoColor=7aa2f7" alt="LeetCode"/></a>
 
-</div>
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 <img title="Visitor counter" src="https://hits.sh/github.com/Harshini-1811.svg?style=flat-square&label=Visitors&color=24283b&labelColor=1a1b27" alt="Visitor counter"/>
 
