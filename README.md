@@ -12,6 +12,11 @@
 <a href="https://leetcode.com/u/harshiniyaddlapalli/"><img title="View LeetCode profile" src="https://img.shields.io/badge/LeetCode-1a1b27?style=for-the-badge&logo=leetcode&logoColor=7aa2f7" alt="LeetCode"/></a>
 <a href="mailto:yaddlapalliharshini@gmail.com"><img title="Send an email" src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email"/></a>
 
+<br/>
+
+<img title="Profile views" src="https://komarev.com/ghpvc/?username=Harshini-1811&label=Profile%20Views&color=24283b&style=flat-square&labelColor=1a1b27" alt="Profile views"/>
+<a href="https://github.com/Harshini-1811?tab=followers"><img title="GitHub followers" src="https://img.shields.io/github/followers/Harshini-1811?label=Followers&style=flat-square&logo=github&logoColor=7aa2f7&color=24283b&labelColor=1a1b27" alt="GitHub followers"/></a>
+
 </div>
 
 <br/>
@@ -155,6 +160,14 @@
 
 <img title="Contribution streak" src="https://streak-stats.demolab.com?user=Harshini-1811&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
+<br/><br/>
+
+<img title="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshini-1811&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%"/>
+
+<br/><br/>
+
+<img title="Contribution snake" src="https://raw.githubusercontent.com/Harshini-1811/Harshini-1811/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%"/>
+
 </div>
 
 <br/>
@@ -165,7 +178,27 @@
 
 <br/>
 
-<sub><code>05 · IN PROGRESS</code></sub>
+<sub><code>05 · PROFILE</code></sub>
+
+<h2>Achievements</h2>
+
+<a href="https://leetcode.com/u/harshiniyaddlapalli/"><img title="LeetCode stats" src="https://leetcard.jacoblin.cool/harshiniyaddlapalli?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" width="70%"/></a>
+
+<br/><br/>
+
+<img title="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=Harshini-1811&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="GitHub trophies"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:7aa2f7,100:0d1117&section=header" width="100%" alt=""/>
+
+<br/>
+
+<sub><code>06 · IN PROGRESS</code></sub>
 
 <h2>Currently Learning</h2>
 
@@ -186,7 +219,7 @@
 
 <br/>
 
-<sub><code>06 · CONTACT</code></sub>
+<sub><code>07 · CONTACT</code></sub>
 
 <h2>Let's Connect</h2>
 
@@ -205,7 +238,7 @@
 
 <div align="center">
 
-<img title="Profile views" src="https://komarev.com/ghpvc/?username=Harshini-1811&label=Profile%20Views&color=24283b&style=flat-square&labelColor=1a1b27" alt="Profile views"/>
+<img title="Visitor counter" src="https://hits.sh/github.com/Harshini-1811.svg?style=flat-square&label=Visitors&color=24283b&labelColor=1a1b27" alt="Visitor counter"/>
 
 <br/><br/>
 
